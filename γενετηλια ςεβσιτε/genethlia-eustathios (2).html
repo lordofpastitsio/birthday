@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Γενέθλια Ευσταθίου Ζαχρή 🎉</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Quicksand:wght@500;600;700&display=swap');
+
+  :root{
+    --pink: #FF3E7F;
+    --orange: #FF8A00;
+    --yellow: #FFD23F;
+    --turquoise: #06D6A0;
+    --teal: #00BBF9;
+    --purple: #8338EC;
+    --blue: #3A86FF;
+    --red: #FF3B3B;
+    --cream: #FFF8ED;
+    --ink: #2B1E3D;
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html{ scroll-behavior: smooth; }
+
+  body{
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(160deg, #FFF8ED 0%, #FFF0F6 40%, #EFF8FF 100%);
+    color: var(--ink);
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  .confetti{
+    position: fixed;
+    top: -10vh;
+    width: 10px;
+    height: 16px;
+    opacity: 0.9;
+    z-index: 0;
+    animation: fall linear infinite;
+  }
+  @keyframes fall{
+    0%{ transform: translateY(0) rotate(0deg); }
+    100%{ transform: translateY(110vh) rotate(540deg); }
+  }
+
+  /* Language switcher */
+  .lang-switcher{
+    position: fixed;
+    top: 14px;
+    right: 14px;
+    z-index: 50;
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    max-width: 260px;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(4px);
+    padding: 8px;
+    border-radius: 16px;
+    border: 2px solid var(--ink);
+  }
+  .lang-btn{
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    border: 2px solid var(--ink);
+    background: white;
+    color: var(--ink);
+    padding: 5px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .lang-btn:hover{ transform: translateY(-2px); }
+  .lang-btn.active{
+    background: linear-gradient(90deg, var(--pink), var(--purple));
+    color: white;
+    border-color: var(--purple);
+  }
+
+  .hero{
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  .balloon-row{
+    display: flex;
+    gap: 16px;
+    margin-bottom: 10px;
+    z-index: 2;
+  }
+  .balloon{
+    width: 44px;
+    height: 56px;
+    border-radius: 50% 50% 50% 50% / 55% 55% 45% 45%;
+    position: relative;
+    animation: bob 3.4s ease-in-out infinite;
+    box-shadow: inset -6px -6px 10px rgba(0,0,0,0.12), inset 6px 6px 14px rgba(255,255,255,0.35);
+  }
+  .balloon::after{
+    content:'';
+    position: absolute;
+    bottom: -34px;
+    left: 50%;
+    width: 2px;
+    height: 34px;
+    background: rgba(43,30,61,0.3);
+    transform: translateX(-50%);
+  }
+  .balloon:nth-child(1){ background: var(--pink); animation-delay: 0s; }
+  .balloon:nth-child(2){ background: var(--yellow); animation-delay: 0.3s; transform: translateY(10px); }
+  .balloon:nth-child(3){ background: var(--turquoise); animation-delay: 0.6s; }
+  .balloon:nth-child(4){ background: var(--purple); animation-delay: 0.9s; transform: translateY(14px); }
+  .balloon:nth-child(5){ background: var(--blue); animation-delay: 0.4s; }
+  .balloon:nth-child(6){ background: var(--orange); animation-delay: 0.7s; transform: translateY(6px); }
+  .balloon:nth-child(7){ background: var(--red); animation-delay: 1.1s; }
+
+  @keyframes bob{
+    0%, 100%{ transform: translateY(0); }
+    50%{ transform: translateY(-16px); }
+  }
+
+  .eyebrow{
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    color: var(--purple);
+    background: white;
+    padding: 6px 18px;
+    border-radius: 999px;
+    box-shadow: 0 4px 0 rgba(131,56,236,0.25);
+    margin-top: 26px;
+    margin-bottom: 22px;
+    z-index: 2;
+    border: 2px solid var(--purple);
+  }
+
+  .title{
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 800;
+    font-size: clamp(2.6rem, 9vw, 5.4rem);
+    line-height: 1.05;
+    z-index: 2;
+    background: linear-gradient(90deg, var(--pink), var(--orange), var(--yellow), var(--turquoise), var(--blue), var(--purple));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    background-size: 400% 100%;
+    animation: gradientShift 5s ease infinite;
+  }
+  @keyframes gradientShift{
+    0%{ background-position: 0% 50%; }
+    50%{ background-position: 100% 50%; }
+    100%{ background-position: 0% 50%; }
+  }
+
+  .subtitle{
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    font-weight: 600;
+    margin-top: 18px;
+    color: var(--ink);
+    z-index: 2;
+  }
+
+  .subtitle span{
+    color: var(--pink);
+    font-weight: 700;
+  }
+
+  .countdown{
+    display: flex;
+    gap: 14px;
+    margin-top: 34px;
+    z-index: 2;
+  }
+
+  .countdown .unit{
+    background: white;
+    border: 3px solid var(--ink);
+    border-radius: 16px;
+    padding: 12px 16px;
+    min-width: 70px;
+    text-align: center;
+    box-shadow: 0 5px 0 rgba(43,30,61,0.12);
+  }
+  .countdown .unit:nth-child(1){ border-color: var(--pink); }
+  .countdown .unit:nth-child(2){ border-color: var(--turquoise); }
+  .countdown .unit:nth-child(3){ border-color: var(--blue); }
+
+  .countdown .num{
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 800;
+    font-size: 1.9rem;
+    color: var(--purple);
+    display: block;
+    line-height: 1;
+  }
+
+  .countdown .label{
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 700;
+    color: #7a6a91;
+  }
+
+  .scroll-hint{
+    margin-top: 44px;
+    font-size: 1.6rem;
+    animation: bounce 1.6s ease-in-out infinite;
+    z-index: 2;
+  }
+  @keyframes bounce{
+    0%,100%{ transform: translateY(0); }
+    50%{ transform: translateY(10px); }
+  }
+
+  section{
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 70px 24px;
+  }
+
+  .card{
+    background: white;
+    border-radius: 28px;
+    padding: 40px 34px;
+    box-shadow: 0 14px 0 rgba(43,30,61,0.08), 0 4px 20px rgba(43,30,61,0.08);
+    border: 4px solid var(--ink);
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before{
+    content:'';
+    position: absolute;
+    top:0; left:0; right:0;
+    height: 8px;
+    background: linear-gradient(90deg, var(--pink), var(--orange), var(--yellow), var(--turquoise), var(--blue), var(--purple));
+  }
+
+  .card + .card{ margin-top: 34px; }
+
+  .c-where{ border-color: var(--turquoise); }
+  .c-dress{ border-color: var(--blue); }
+  .c-gifts{ border-color: var(--pink); }
+  .c-food{ border-color: var(--orange); }
+  .c-guests{ border-color: var(--purple); }
+  .c-program{ border-color: var(--teal); }
+  .c-photo{ border-color: var(--red); }
+
+  .tag{
+    display: inline-block;
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: white;
+    padding: 5px 16px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+
+  .tag.where{ background: var(--turquoise); }
+  .tag.gifts{ background: var(--pink); }
+  .tag.who{ background: var(--purple); }
+  .tag.food{ background: var(--orange); }
+  .tag.dress{ background: var(--blue); }
+  .tag.photo{ background: var(--red); }
+  .tag.program{ background: var(--teal); }
+
+  h2{
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 14px;
+  }
+
+  h3.subhead{
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin: 24px 0 8px;
+    color: var(--purple);
+  }
+  h3.subhead:first-of-type{ margin-top: 6px; }
+
+  p{
+    font-size: 1.08rem;
+    line-height: 1.65;
+    color: #4a3d5c;
+  }
+
+  .card img{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 320px;
+    object-fit: cover;
+    display: block;
+    border-radius: 18px;
+    margin-top: 12px;
+    border: 3px solid var(--ink);
+  }
+
+  .gift-options{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 22px;
+  }
+  .gift-option{
+    flex: 1 1 220px;
+    background: var(--cream);
+    border: 3px dashed var(--purple);
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+  }
+  .gift-option:nth-child(2){ border-color: var(--turquoise); }
+  .gift-option .icon{ font-size: 2.2rem; margin-bottom: 8px; display: block; }
+  .gift-option h3{ font-family: 'Baloo 2', sans-serif; font-size: 1.15rem; margin-bottom: 6px; color: var(--ink); }
+  .gift-option p{ font-size: 0.95rem; }
+
+  .guests{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 22px;
+    justify-content: center;
+  }
+  .guest-chip{
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    min-width: 58px;
+    height: 58px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    color: white;
+    box-shadow: 0 4px 0 rgba(43,30,61,0.15);
+    transform: rotate(var(--rot));
+    transition: transform 0.2s ease;
+  }
+  .guest-chip:hover{ transform: rotate(0deg) scale(1.08); }
+  .guest-chip:nth-child(7n+1){ background: var(--pink); }
+  .guest-chip:nth-child(7n+2){ background: var(--yellow); color: var(--ink); }
+  .guest-chip:nth-child(7n+3){ background: var(--turquoise); }
+  .guest-chip:nth-child(7n+4){ background: var(--purple); }
+  .guest-chip:nth-child(7n+5){ background: var(--blue); }
+  .guest-chip:nth-child(7n+6){ background: var(--orange); }
+  .guest-chip:nth-child(7n+7){ background: var(--red); }
+
+  .special-guest{
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 26px;
+    padding: 18px 20px;
+    background: linear-gradient(90deg, rgba(255,62,127,0.1), rgba(131,56,236,0.1));
+    border: 3px solid var(--purple);
+    border-radius: 18px;
+  }
+  .special-guest .icon{ font-size: 2.4rem; flex-shrink: 0; }
+  .special-guest h3{ font-family: 'Baloo 2', sans-serif; font-size: 1.1rem; margin-bottom: 4px; color: var(--ink); }
+  .special-guest p{ font-size: 0.95rem; margin: 0; }
+
+  .cake-row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 20px;
+  }
+  .cake-card{
+    flex: 1 1 220px;
+    border-radius: 20px;
+    padding: 22px;
+    text-align: center;
+    border: 3px solid var(--ink);
+  }
+  .cake-card.pizza{ background: linear-gradient(160deg, #FFF0DC, #FFDDA8); border-color: var(--orange); }
+  .cake-card.linux{ background: linear-gradient(160deg, #E8F9F1, #C9F2E1); border-color: var(--turquoise); }
+  .cake-card .cake-icon{ font-size: 2.6rem; display: block; margin-bottom: 10px; }
+  .cake-card h3{ font-family: 'Baloo 2', sans-serif; font-size: 1.2rem; margin-bottom: 6px; }
+  .cake-card p{ font-size: 0.95rem; }
+
+  .dress-row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+  }
+  .dress-chip{
+    background: var(--cream);
+    border: 2px solid var(--blue);
+    color: var(--blue);
+    font-weight: 700;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 0.95rem;
+  }
+  .dress-chip:nth-child(2){ border-color: var(--pink); color: var(--pink); }
+  .dress-chip:nth-child(3){ border-color: var(--turquoise); color: var(--turquoise); }
+
+  .hashtag-box{
+    margin-top: 20px;
+    text-align: center;
+    padding: 24px;
+    background: var(--cream);
+    border: 3px dashed var(--red);
+    border-radius: 18px;
+  }
+  .hashtag-box .tag-text{
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 800;
+    font-size: 1.8rem;
+    background: linear-gradient(90deg, var(--pink), var(--purple));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  footer{
+    text-align: center;
+    padding: 50px 24px 70px;
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 700;
+    font-size: 1.3rem;
+    background: linear-gradient(90deg, var(--pink), var(--purple));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    z-index: 1;
+    position: relative;
+  }
+  footer .small{
+    display: block;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #7a6a91;
+    margin-top: 8px;
+    -webkit-text-fill-color: #7a6a91;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *, *::before, *::after{
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div id="confetti-container"></div>
+
+<div class="lang-switcher" id="lang-switcher"></div>
+
+<section class="hero">
+  <div class="balloon-row">
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+  </div>
+  <div class="eyebrow" data-i18n="eyebrow">Πρόσκληση γενεθλίων</div>
+  <h1 class="title">Ευστάθιος<br>Ζαχρής</h1>
+  <p class="subtitle" data-i18n-html="heroSubtitle">Κλείνει τα <span>17</span> του χρόνια και σε θέλει εκεί!</p>
+  <div class="countdown" id="countdown">
+    <div class="unit"><span class="num" id="cd-days">--</span><span class="label" data-i18n="cdDays">Μέρες</span></div>
+    <div class="unit"><span class="num" id="cd-hours">--</span><span class="label" data-i18n="cdHours">Ώρες</span></div>
+    <div class="unit"><span class="num" id="cd-mins">--</span><span class="label" data-i18n="cdMins">Λεπτά</span></div>
+  </div>
+  <div class="scroll-hint">↓</div>
+</section>
+
+<section>
+  <div class="card c-where">
+    <span class="tag where" data-i18n="whereTag">Πού & Πότε</span>
+    <h2 data-i18n="whereTitle">Στο σπίτι του Ευσταθίου 🏠 · 16 Αυγούστου</h2>
+    <p data-i18n="whereText">Το πάρτι θα γίνει στο σπίτι του γιορτινού μας — άνετα, οικεία και με όλο το κέφι που χρειάζεται μια σωστή γιορτή. Έλα με όρεξη για φαγητό, γέλιο και τούρτα!</p>
+  </div>
+
+  <div class="card c-dress">
+    <span class="tag dress" data-i18n="dressTag">Dress code</span>
+    <h2 data-i18n="dressTitle">Πώς να ντυθείς 👕</h2>
+    <p data-i18n="dressText">Τίποτα επίσημο — άνετα ρούχα, κέφι και όποιο αγαπημένο σου φανελάκι ομάδας θες να φορέσεις, μιας και θα παίξουμε μπάλα!</p>
+    <div class="dress-row">
+      <span class="dress-chip" data-i18n="dressChip1">Casual</span>
+      <span class="dress-chip" data-i18n="dressChip2">Αθλητικά</span>
+      <span class="dress-chip" data-i18n="dressChip3">Ό,τι σε βολεύει για μπάλα</span>
+    </div>
+  </div>
+
+  <div class="card c-gifts">
+    <span class="tag gifts" data-i18n="giftsTag">Δώρα</span>
+    <h2 data-i18n="giftsTitle">Τι θα χαρεί ο Ευστάθιος 🎁</h2>
+    <p data-i18n="giftsText">Αν σκέφτεσαι δώρο, ο τιμώμενος δέχεται ευχαρίστως τα εξής δύο είδη:</p>
+    <div class="gift-options">
+      <div class="gift-option">
+        <span class="icon">📦</span>
+        <h3 data-i18n="giftPhysicalTitle">Φυσικό δώρο</h3>
+        <p data-i18n="giftPhysicalText">Οτιδήποτε κρατιέται στο χέρι — φέρτο μαζί σου στο πάρτι.</p>
+      </div>
+      <div class="gift-option">
+        <span class="icon">🎮</span>
+        <h3 data-i18n="giftSteamTitle">Steam gift game</h3>
+        <p data-i18n="giftSteamText">Στείλτο απευθείας στον λογαριασμό του Steam του Ευσταθίου.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card c-food">
+    <span class="tag food" data-i18n="foodTag">Φαγητό</span>
+    <h2 data-i18n="foodTitle">Στο μενού 🍕</h2>
+    <p data-i18n="foodText">Φέτος θα έχει πίτσα με γατάκια και μια Linux themed τούρτα, γιατί ο Ευστάθιος δεν διαλέγει ανάμεσα στα δύο του πάθη:</p>
+    <div class="cake-row">
+      <div class="cake-card pizza">
+        <span class="cake-icon">🐱🍕</span>
+        <h3 data-i18n="pizzaTitle">Πίτσα με γατάκια</h3>
+        <p data-i18n="pizzaText">Ζεστή, τυρένια πίτσα διακοσμημένη με χαριτωμένα γατάκια.</p>
+      </div>
+      <div class="cake-card linux">
+        <span class="cake-icon">🐧🎂</span>
+        <h3 data-i18n="linuxCakeTitle">Linux themed τούρτα</h3>
+        <p data-i18n="linuxCakeText">Αφιερωμένη στον Tux, για τον πιο nerdy γιορτινό της παρέας.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card c-guests">
+    <span class="tag who" data-i18n="guestsTag">Καλεσμένοι</span>
+    <h2 data-i18n="guestsTitle">Ποιοι θα είναι εκεί 🎊</h2>
+    <p data-i18n="guestsText">Η παρέα που δεν πρέπει να λείπει:</p>
+    <div class="guests">
+      <div class="guest-chip" style="--rot:-6deg">Α.Δ.</div>
+      <div class="guest-chip" style="--rot:4deg">Β.Β.</div>
+      <div class="guest-chip" style="--rot:-3deg">Ζ.Π.</div>
+      <div class="guest-chip" style="--rot:7deg">Δ.Π.</div>
+      <div class="guest-chip" style="--rot:-8deg">Σ.Χ.</div>
+    </div>
+    <div class="special-guest">
+      <span class="icon">⚽</span>
+      <div>
+        <h3 data-i18n="specialGuestTitle">Special guests: Paul Pogba, Kylian Mbappé, Zinedine Zidane, Cristiano Ronaldo, Diego Armando Maradona</h3>
+        <img src="a.png" alt="Special guests photo">
+        <p data-i18n="specialGuestText">Ναι, καλά διάβασες — οι θεοί του ποδοσφαίρου θα κάνουν την εμφάνισή τους στο πάρτι!</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card c-program">
+    <span class="tag program" data-i18n="programTag">Πρόγραμμα</span>
+    <h2 data-i18n="programTitle">Αμέτρητοι τρόποι διασκέδασης!</h2>
+
+    <h3 class="subhead" data-i18n="footballTitle">FOOTBALL, FUTBOL, ΠΟΔΟΣΦΑΙΡΟ</h3>
+    <img src="pod.webp" alt="Football photo">
+    <p data-i18n="footballText">Σαν τρελλά αγόρια που είμαστε, θα μετατοπιστούμε στο γήπεδο της γειτονιάς να παίξουμε ποδόσφαιρο!</p>
+
+    <h3 class="subhead" data-i18n="movieTitle">MOVIE, TRABAJAR, ΕΡΓΟ</h3>
+    <img src="two-scared-nerds-watching-horror-movie-late-at-night.webp" alt="Movie night photo">
+    <p data-i18n="movieText">Θα δούμε μαγικές ταινίες!</p>
+
+    <h3 class="subhead" data-i18n="gamingTitle">GAMING</h3>
+    <img src="gam.webp" alt="Gaming photo">
+    <p data-i18n="gamingText">Θα παίξουμε!</p>
+
+    <h3 class="subhead" data-i18n="movieTitle">ΘΑ ΦΑΜΕ</h3>
+    <img src="tiktoker.webp" alt="Movie night photo">
+    <p data-i18n="movieText">Θα φαμε φαγητό!</p>
+
+
+    <h3 class="subhead" data-i18n="moreTitle">ΚΑΙ ΠΑΡΑ ΠΟΛΛΑ ΑΛΛΑ!</h3>
+  </div>
+
+  <div class="card c-photo">
+    <span class="tag photo" data-i18n="photoTag">Αναμνήσεις</span>
+    <h2 data-i18n="photoTitle">Απαθανάτισε τη βραδιά 📸</h2>
+    <p data-i18n="photoText">Τράβα φωτογραφίες και βιντεάκια όλο το βράδυ — θα τα μαζέψουμε όλοι μαζί μετά το πάρτι.</p>
+    <div class="hashtag-box">
+      <span class="tag-text">#Efstathios17</span>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  <span data-i18n="footerMain">Τα βλέπουμε εκεί! 🥳</span>
+  <span class="small" data-i18n="footerSmall">Ευστάθιος Ζαχρής · Γενέθλια στο σπίτι</span>
+</footer>
+
+<script>
+  // ---------- Confetti ----------
+  const colors = ['#FF3E7F', '#FF8A00', '#FFD23F', '#06D6A0', '#00BBF9', '#8338EC', '#3A86FF', '#FF3B3B'];
+  const container = document.getElementById('confetti-container');
+  const count = 50;
+  for(let i = 0; i < count; i++){
+    const el = document.createElement('div');
+    el.className = 'confetti';
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.background = colors[Math.floor(Math.random() * colors.length)];
+    el.style.animationDuration = (5 + Math.random() * 6) + 's';
+    el.style.animationDelay = (Math.random() * 8) + 's';
+    el.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+    container.appendChild(el);
+  }
+
+  // ---------- Countdown ----------
+  function getTargetDate(){
+    const now = new Date();
+    let year = now.getFullYear();
+    let target = new Date(year, 7, 16, 18, 0, 0);
+    if(target < now){ target = new Date(year + 1, 7, 16, 18, 0, 0); }
+    return target;
+  }
+  const target = getTargetDate();
+  function updateCountdown(){
+    const now = new Date();
+    let diff = target - now;
+    if(diff < 0) diff = 0;
+    const days = Math.floor(diff / (1000*60*60*24));
+    const hours = Math.floor((diff / (1000*60*60)) % 24);
+    const mins = Math.floor((diff / (1000*60)) % 60);
+    document.getElementById('cd-days').textContent = days;
+    document.getElementById('cd-hours').textContent = hours;
+    document.getElementById('cd-mins').textContent = mins;
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000 * 30);
+
+  // ---------- i18n ----------
+  const translations = {
+    el: {
+      eyebrow: "Πρόσκληση γενεθλίων",
+      heroSubtitle: 'Κλείνει τα <span>17</span> του χρόνια και σε θέλει εκεί!',
+      cdDays: "Μέρες", cdHours: "Ώρες", cdMins: "Λεπτά",
+      whereTag: "Πού & Πότε",
+      whereTitle: "Στο σπίτι του Ευσταθίου 🏠 · 16 Αυγούστου",
+      whereText: "Το πάρτι θα γίνει στο σπίτι του γιορτινού μας — άνετα, οικεία και με όλο το κέφι που χρειάζεται μια σωστή γιορτή. Έλα με όρεξη για φαγητό, γέλιο και τούρτα!",
+      dressTag: "Dress code",
+      dressTitle: "Πώς να ντυθείς 👕",
+      dressText: "Τίποτα επίσημο — άνετα ρούχα, κέφι και όποιο αγαπημένο σου φανελάκι ομάδας θες να φορέσεις, μιας και θα παίξουμε μπάλα!",
+      dressChip1: "Casual", dressChip2: "Αθλητικά", dressChip3: "Ό,τι σε βολεύει για μπάλα",
+      giftsTag: "Δώρα",
+      giftsTitle: "Τι θα χαρεί ο Ευστάθιος 🎁",
+      giftsText: "Αν σκέφτεσαι δώρο, ο τιμώμενος δέχεται ευχαρίστως τα εξής δύο είδη:",
+      giftPhysicalTitle: "Φυσικό δώρο",
+      giftPhysicalText: "Οτιδήποτε κρατιέται στο χέρι — φέρτο μαζί σου στο πάρτι.",
+      giftSteamTitle: "Steam gift game",
+      giftSteamText: "Στείλτο απευθείας στον λογαριασμό του Steam του Ευσταθίου.",
+      foodTag: "Φαγητό",
+      foodTitle: "Στο μενού 🍕",
+      foodText: "Φέτος θα έχει πίτσα με γατάκια και μια Linux themed τούρτα, γιατί ο Ευστάθιος δεν διαλέγει ανάμεσα στα δύο του πάθη:",
+      pizzaTitle: "Πίτσα με γατάκια",
+      pizzaText: "Ζεστή, τυρένια πίτσα διακοσμημένη με χαριτωμένα γατάκια.",
+      linuxCakeTitle: "Linux themed τούρτα",
+      linuxCakeText: "Αφιερωμένη στον Tux, για τον πιο nerdy γιορτινό της παρέας.",
+      guestsTag: "Καλεσμένοι",
+      guestsTitle: "Ποιοι θα είναι εκεί 🎊",
+      guestsText: "Η παρέα που δεν πρέπει να λείπει:",
+      specialGuestTitle: "Special guests: Paul Pogba, Kylian Mbappé, Zinedine Zidane, Cristiano Ronaldo, Diego Armando Maradona",
+      specialGuestText: "Ναι, καλά διάβασες — οι θεοί του ποδοσφαίρου θα κάνουν την εμφάνισή τους στο πάρτι!",
+      programTag: "Πρόγραμμα",
+      programTitle: "Αμέτρητοι τρόποι διασκέδασης!",
+      footballTitle: "FOOTBALL, FUTBOL, ΠΟΔΟΣΦΑΙΡΟ",
+      footballText: "Σαν τρελλά αγόρια που είμαστε, θα μετατοπιστούμε στο γήπεδο της γειτονιάς να παίξουμε ποδόσφαιρο!",
+      movieTitle: "MOVIE, TRABAJAR, ΕΡΓΟ",
+      movieText: "Θα δούμε μαγικές ταινίες!",
+      gamingTitle: "GAMING",
+      gamingText: "Θα παίξουμε!",
+      moreTitle: "ΚΑΙ ΠΑΡΑ ΠΟΛΛΑ ΑΛΛΑ!",
+      photoTag: "Αναμνήσεις",
+      photoTitle: "Απαθανάτισε τη βραδιά 📸",
+      photoText: "Τράβα φωτογραφίες και βιντεάκια όλο το βράδυ — θα τα μαζέψουμε όλοι μαζί μετά το πάρτι.",
+      footerMain: "Τα βλέπουμε εκεί! 🥳",
+      footerSmall: "Ευστάθιος Ζαχρής · Γενέθλια στο σπίτι"
+    },
+    en: {
+      eyebrow: "Birthday invitation",
+      heroSubtitle: 'Turning <span>17</span> and wants you there!',
+      cdDays: "Days", cdHours: "Hours", cdMins: "Minutes",
+      whereTag: "Where & When",
+      whereTitle: "At Efstathios's house 🏠 · August 16",
+      whereText: "The party will be at the birthday boy's house — cozy, relaxed, and full of all the fun a proper celebration needs. Come hungry for food, laughs, and cake!",
+      dressTag: "Dress code",
+      dressTitle: "What to wear 👕",
+      dressText: "Nothing fancy — comfy clothes, good energy, and feel free to wear your favorite team jersey, since we'll be playing football!",
+      dressChip1: "Casual", dressChip2: "Sporty", dressChip3: "Whatever's comfy for football",
+      giftsTag: "Gifts",
+      giftsTitle: "What Efstathios will love 🎁",
+      giftsText: "If you're thinking of a gift, the birthday boy happily accepts these two kinds:",
+      giftPhysicalTitle: "Physical gift",
+      giftPhysicalText: "Anything you can hold in your hands — bring it to the party.",
+      giftSteamTitle: "Steam gift game",
+      giftSteamText: "Send it directly to Efstathios's Steam account.",
+      foodTag: "Food",
+      foodTitle: "On the menu 🍕",
+      foodText: "This year there'll be a cat-themed pizza and a Linux-themed cake, because Efstathios can't choose between his two passions:",
+      pizzaTitle: "Cat pizza",
+      pizzaText: "A hot, cheesy pizza decorated with adorable cats.",
+      linuxCakeTitle: "Linux-themed cake",
+      linuxCakeText: "Dedicated to Tux, for the nerdiest member of the crew.",
+      guestsTag: "Guests",
+      guestsTitle: "Who's coming 🎊",
+      guestsText: "The crew that can't be missing:",
+      specialGuestTitle: "Special guests: Paul Pogba, Kylian Mbappé, Zinedine Zidane, Cristiano Ronaldo, Diego Armando Maradona",
+      specialGuestText: "Yes, you read that right — the football legends will be making an appearance at the party!",
+      programTag: "Schedule",
+      programTitle: "Endless ways to have fun!",
+      footballTitle: "FOOTBALL, FUTBOL, SOCCER",
+      footballText: "Like the crazy guys we are, we'll head to the neighborhood pitch to play football!",
+      movieTitle: "MOVIE NIGHT",
+      movieText: "We'll watch some great movies!",
+      gamingTitle: "GAMING",
+      gamingText: "We'll game!",
+      moreTitle: "AND SO MUCH MORE!",
+      photoTag: "Memories",
+      photoTitle: "Capture the night 📸",
+      photoText: "Take photos and videos all night long — we'll gather them all together after the party.",
+      footerMain: "See you there! 🥳",
+      footerSmall: "Efstathios Zachris · Birthday at home"
+    },
+    es: {
+      eyebrow: "Invitación de cumpleaños",
+      heroSubtitle: 'Cumple <span>17</span> años y te quiere allí!',
+      cdDays: "Días", cdHours: "Horas", cdMins: "Minutos",
+      whereTag: "Dónde y cuándo",
+      whereTitle: "En casa de Efstathios 🏠 · 16 de agosto",
+      whereText: "La fiesta será en casa del cumpleañero — cómoda, familiar y con toda la diversión que se necesita para una buena celebración. ¡Ven con ganas de comer, reír y comer tarta!",
+      dressTag: "Código de vestimenta",
+      dressTitle: "Qué ponerte 👕",
+      dressText: "Nada formal — ropa cómoda, buena energía y siéntete libre de llevar la camiseta de tu equipo favorito, ¡porque jugaremos fútbol!",
+      dressChip1: "Informal", dressChip2: "Deportivo", dressChip3: "Lo que te sea cómodo para jugar",
+      giftsTag: "Regalos",
+      giftsTitle: "Lo que le encantará a Efstathios 🎁",
+      giftsText: "Si estás pensando en un regalo, el cumpleañero acepta con gusto estos dos tipos:",
+      giftPhysicalTitle: "Regalo físico",
+      giftPhysicalText: "Cualquier cosa que se pueda sostener en la mano — tráelo a la fiesta.",
+      giftSteamTitle: "Juego de regalo en Steam",
+      giftSteamText: "Envíalo directamente a la cuenta de Steam de Efstathios.",
+      foodTag: "Comida",
+      foodTitle: "En el menú 🍕",
+      foodText: "Este año habrá una pizza temática de gatos y una tarta temática de Linux, porque Efstathios no puede elegir entre sus dos pasiones:",
+      pizzaTitle: "Pizza de gatitos",
+      pizzaText: "Una pizza calentita y con mucho queso, decorada con adorables gatitos.",
+      linuxCakeTitle: "Tarta temática de Linux",
+      linuxCakeText: "Dedicada a Tux, para el miembro más nerd del grupo.",
+      guestsTag: "Invitados",
+      guestsTitle: "Quiénes vienen 🎊",
+      guestsText: "La pandilla que no puede faltar:",
+      specialGuestTitle: "Invitados especiales: Paul Pogba, Kylian Mbappé, Zinedine Zidane, Cristiano Ronaldo, Diego Armando Maradona",
+      specialGuestText: "Sí, leíste bien — ¡las leyendas del fútbol harán su aparición en la fiesta!",
+      programTag: "Programa",
+      programTitle: "¡Formas infinitas de divertirse!",
+      footballTitle: "FÚTBOL",
+      footballText: "Como los locos que somos, iremos a la cancha del barrio a jugar fútbol!",
+      movieTitle: "NOCHE DE PELÍCULAS",
+      movieText: "¡Veremos películas geniales!",
+      gamingTitle: "VIDEOJUEGOS",
+      gamingText: "¡Jugaremos!",
+      moreTitle: "¡Y MUCHO MÁS!",
+      photoTag: "Recuerdos",
+      photoTitle: "Captura la noche 📸",
+      photoText: "Toma fotos y videos toda la noche — las reuniremos todas después de la fiesta.",
+      footerMain: "¡Nos vemos allí! 🥳",
+      footerSmall: "Efstathios Zachris · Cumpleaños en casa"
+    },
+    fr: {
+      eyebrow: "Invitation d'anniversaire",
+      heroSubtitle: "Fête ses <span>17</span> ans et te veut là-bas !",
+      cdDays: "Jours", cdHours: "Heures", cdMins: "Minutes",
+      whereTag: "Où & Quand",
+      whereTitle: "Chez Efstathios 🏠 · 16 août",
+      whereText: "La fête aura lieu chez le fêté — confortable, chaleureuse et pleine de toute l'ambiance qu'il faut pour une vraie célébration. Viens avec l'appétit pour manger, rire et manger du gâteau !",
+      dressTag: "Tenue",
+      dressTitle: "Comment s'habiller 👕",
+      dressText: "Rien de formel — des vêtements confortables, de la bonne humeur, et n'hésite pas à porter le maillot de ton équipe préférée, car on va jouer au foot !",
+      dressChip1: "Décontracté", dressChip2: "Sportif", dressChip3: "Ce qui est confortable pour jouer",
+      giftsTag: "Cadeaux",
+      giftsTitle: "Ce qui fera plaisir à Efstathios 🎁",
+      giftsText: "Si tu penses à un cadeau, le fêté accepte volontiers ces deux types :",
+      giftPhysicalTitle: "Cadeau physique",
+      giftPhysicalText: "N'importe quoi qui se tient dans la main — apporte-le à la fête.",
+      giftSteamTitle: "Jeu offert sur Steam",
+      giftSteamText: "Envoie-le directement sur le compte Steam d'Efstathios.",
+      foodTag: "Nourriture",
+      foodTitle: "Au menu 🍕",
+      foodText: "Cette année, il y aura une pizza à thème chats et un gâteau à thème Linux, car Efstathios ne peut pas choisir entre ses deux passions :",
+      pizzaTitle: "Pizza aux chats",
+      pizzaText: "Une pizza chaude et fromagère décorée d'adorables chats.",
+      linuxCakeTitle: "Gâteau à thème Linux",
+      linuxCakeText: "Dédié à Tux, pour le membre le plus geek de la bande.",
+      guestsTag: "Invités",
+      guestsTitle: "Qui sera là 🎊",
+      guestsText: "La bande qui ne doit pas manquer :",
+      specialGuestTitle: "Invités spéciaux : Paul Pogba, Kylian Mbappé, Zinedine Zidane, Cristiano Ronaldo, Diego Armando Maradona",
+      specialGuestText: "Oui, tu as bien lu — les légendes du football feront leur apparition à la fête !",
+      programTag: "Programme",
+      programTitle: "Des tonnes de façons de s'amuser !",
+      footballTitle: "FOOTBALL",
+      footballText: "Comme les fous qu'on est, on ira sur le terrain du quartier pour jouer au foot !",
+      movieTitle: "SOIRÉE FILM",
+      movieText: "On regardera de super films !",
+      gamingTitle: "JEUX VIDÉO",
+      gamingText: "On va jouer !",
+      moreTitle: "ET BIEN PLUS ENCORE !",
+      photoTag: "Souvenirs",
+      photoTitle: "Immortalise la soirée 📸",
+      photoText: "Prends des photos et des vidéos toute la soirée — on les rassemblera tous ensemble après la fête.",
+      footerMain: "On se voit là-bas ! 🥳",
+      footerSmall: "Efstathios Zachris · Anniversaire à la maison"
+    },
+    de: {
+      eyebrow: "Geburtstagseinladung",
+      heroSubtitle: "Wird <span>17</span> und will dich dabei haben!",
+      cdDays: "Tage", cdHours: "Stunden", cdMins: "Minuten",
+      whereTag: "Wo & Wann",
+      whereTitle: "Bei Efstathios zu Hause 🏠 · 16. August",
+      whereText: "Die Party findet zu Hause beim Geburtstagskind statt — gemütlich, vertraut und mit all dem Spaß, den eine richtige Feier braucht. Komm mit Appetit auf Essen, Lachen und Kuchen!",
+      dressTag: "Dresscode",
+      dressTitle: "Was anziehen 👕",
+      dressText: "Nichts Formelles — bequeme Kleidung, gute Laune, und trag gerne dein Lieblingstrikot, denn wir spielen Fußball!",
+      dressChip1: "Lässig", dressChip2: "Sportlich", dressChip3: "Was fürs Fußballspielen bequem ist",
+      giftsTag: "Geschenke",
+      giftsTitle: "Was Efstathios freuen wird 🎁",
+      giftsText: "Falls du an ein Geschenk denkst, freut sich das Geburtstagskind über diese zwei Arten:",
+      giftPhysicalTitle: "Physisches Geschenk",
+      giftPhysicalText: "Alles, was man in der Hand halten kann — bring es zur Party mit.",
+      giftSteamTitle: "Steam-Geschenkspiel",
+      giftSteamText: "Schick es direkt an Efstathios' Steam-Konto.",
+      foodTag: "Essen",
+      foodTitle: "Auf der Speisekarte 🍕",
+      foodText: "Dieses Jahr gibt es eine Katzen-Pizza und einen Linux-Kuchen, denn Efstathios kann sich nicht zwischen seinen zwei Leidenschaften entscheiden:",
+      pizzaTitle: "Katzen-Pizza",
+      pizzaText: "Eine heiße, käsige Pizza, verziert mit niedlichen Katzen.",
+      linuxCakeTitle: "Linux-Kuchen",
+      linuxCakeText: "Gewidmet Tux, für das nerdigste Mitglied der Truppe.",
+      guestsTag: "Gäste",
+      guestsTitle: "Wer dabei ist 🎊",
+      guestsText: "Die Truppe, die nicht fehlen darf:",
+      specialGuestTitle: "Besondere Gäste: Paul Pogba, Kylian Mbappé, Zinedine Zidane, Cristiano Ronaldo, Diego Armando Maradona",
+      specialGuestText: "Ja, du hast richtig gelesen — die Fußballlegenden werden bei der Party auftauchen!",
+      programTag: "Programm",
+      programTitle: "Unzählige Wege, Spaß zu haben!",
+      footballTitle: "FUSSBALL",
+      footballText: "Wie die verrückten Jungs, die wir sind, gehen wir zum Platz im Viertel und spielen Fußball!",
+      movieTitle: "FILMABEND",
+      movieText: "Wir schauen tolle Filme!",
+      gamingTitle: "GAMING",
+      gamingText: "Wir zocken!",
+      moreTitle: "UND VIEL MEHR!",
+      photoTag: "Erinnerungen",
+      photoTitle: "Halte den Abend fest 📸",
+      photoText: "Mach die ganze Nacht Fotos und Videos — wir sammeln sie alle nach der Party.",
+      footerMain: "Bis dann! 🥳",
+      footerSmall: "Efstathios Zachris · Geburtstag zu Hause"
+    },
+    it: {
+      eyebrow: "Invito di compleanno",
+      heroSubtitle: "Compie <span>17</span> anni e ti vuole lì!",
+      cdDays: "Giorni", cdHours: "Ore", cdMins: "Minuti",
+      whereTag: "Dove & Quando",
+      whereTitle: "A casa di Efstathios 🏠 · 16 agosto",
+      whereText: "La festa si terrà a casa del festeggiato — accogliente, familiare e piena di tutto il divertimento che serve per una vera celebrazione. Vieni con appetito per cibo, risate e torta!",
+      dressTag: "Dress code",
+      dressTitle: "Come vestirsi 👕",
+      dressText: "Niente di formale — abiti comodi, buona energia, e sentiti libero di indossare la maglia della tua squadra preferita, perché giocheremo a calcio!",
+      dressChip1: "Casual", dressChip2: "Sportivo", dressChip3: "Ciò che è comodo per giocare",
+      giftsTag: "Regali",
+      giftsTitle: "Cosa renderà felice Efstathios 🎁",
+      giftsText: "Se stai pensando a un regalo, il festeggiato accetta volentieri questi due tipi:",
+      giftPhysicalTitle: "Regalo fisico",
+      giftPhysicalText: "Qualsiasi cosa si possa tenere in mano — portalo alla festa.",
+      giftSteamTitle: "Gioco regalo su Steam",
+      giftSteamText: "Inviaglielo direttamente all'account Steam di Efstathios.",
+      foodTag: "Cibo",
+      foodTitle: "Nel menù 🍕",
+      foodText: "Quest'anno ci sarà una pizza a tema gatti e una torta a tema Linux, perché Efstathios non riesce a scegliere tra le sue due passioni:",
+      pizzaTitle: "Pizza con i gattini",
+      pizzaText: "Una pizza calda e filante decorata con adorabili gattini.",
+      linuxCakeTitle: "Torta a tema Linux",
+      linuxCakeText: "Dedicata a Tux, per il membro più nerd della compagnia.",
+      guestsTag: "Ospiti",
+      guestsTitle: "Chi ci sarà 🎊",
+      guestsText: "La compagnia che non può mancare:",
+      specialGuestTitle: "Ospiti speciali: Paul Pogba, Kylian Mbappé, Zinedine Zidane, Cristiano Ronaldo, Diego Armando Maradona",
+      specialGuestText: "Sì, hai letto bene — le leggende del calcio faranno la loro comparsa alla festa!",
+      programTag: "Programma",
+      programTitle: "Infiniti modi per divertirsi!",
+      footballTitle: "CALCIO",
+      footballText: "Da matti quali siamo, andremo al campetto del quartiere a giocare a calcio!",
+      movieTitle: "SERATA FILM",
+      movieText: "Guarderemo dei bei film!",
+      gamingTitle: "VIDEOGIOCHI",
+      gamingText: "Giocheremo!",
+      moreTitle: "E MOLTO ALTRO ANCORA!",
+      photoTag: "Ricordi",
+      photoTitle: "Cattura la serata 📸",
+      photoText: "Scatta foto e video per tutta la notte — le raccoglieremo tutte insieme dopo la festa.",
+      footerMain: "Ci vediamo lì! 🥳",
+      footerSmall: "Efstathios Zachris · Compleanno a casa"
+    }
+  };
+
+  const langMeta = {
+    el: { flag: "🇬🇷", label: "EL" },
+    en: { flag: "🇬🇧", label: "EN" },
+    es: { flag: "🇪🇸", label: "ES" },
+    fr: { flag: "🇫🇷", label: "FR" },
+    de: { flag: "🇩🇪", label: "DE" },
+    it: { flag: "🇮🇹", label: "IT" }
+  };
+
+  const switcher = document.getElementById('lang-switcher');
+  Object.keys(langMeta).forEach(code => {
+    const btn = document.createElement('button');
+    btn.className = 'lang-btn' + (code === 'el' ? ' active' : '');
+    btn.textContent = langMeta[code].flag + ' ' + langMeta[code].label;
+    btn.dataset.lang = code;
+    btn.addEventListener('click', () => setLanguage(code));
+    switcher.appendChild(btn);
+  });
+
+  function setLanguage(code){
+    const dict = translations[code] || translations.el;
+    document.documentElement.lang = code;
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if(dict[key] !== undefined) el.textContent = dict[key];
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+      const key = el.getAttribute('data-i18n-html');
+      if(dict[key] !== undefined) el.innerHTML = dict[key];
+    });
+    document.querySelectorAll('.lang-btn').forEach(b => {
+      b.classList.toggle('active', b.dataset.lang === code);
+    });
+  }
+</script>
+
+</body>
+</html>
